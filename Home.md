@@ -12,5 +12,5 @@ Feel free to message me for any additional information.
 
 If these codes turn out to be useful for you, we would be thankful if you cite the original study:
 
-Mostame, Parham, and Sepideh Sadaghiani. "Phase-and amplitude-coupling are tied by an intrinsic spatial organization but show divergent stimulus-related changes." NeuroImage (2020): 117051. (https://doi.org/10.1016/j.neuroimage.2020.117051)
+_Mostame, Parham, and Sepideh Sadaghiani. "Phase-and amplitude-coupling are tied by an intrinsic spatial organization but show divergent stimulus-related changes." NeuroImage (2020): 117051. (https://doi.org/10.1016/j.neuroimage.2020.117051)_
 
